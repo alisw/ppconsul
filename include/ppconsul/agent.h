@@ -6,6 +6,7 @@
 
 #pragma once
 
+#include <cstdint>
 #include "ppconsul/consul.h"
 #include "ppconsul/helpers.h"
 #include "ppconsul/types.h"
